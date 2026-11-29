@@ -40,7 +40,6 @@ public:
     void exeDown();
 
 
-    BossKameck* mBossKameck;
     BossKameckDemoPosition* mDemoPos;
     const Nerve* mDemoNerve;
     const char* mCurDemoName;

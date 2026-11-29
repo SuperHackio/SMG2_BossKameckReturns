@@ -16,7 +16,6 @@ class BossKameckStateBattle : public ActorStateBase<BossKameck> {
 public:
     BossKameckStateBattle(BossKameck*);
 
-    virtual ~BossKameckStateBattle();
     virtual void init();
     virtual void appear();
     virtual void control();
@@ -48,7 +47,6 @@ public:
     bool isEnableDamage() const;
     bool isEnableGuard() const;
 
-    BossKameck* mBossKameck;                      // _C
     BossKameckMoveRail* mMoveRail;                  // _10
     BossKameckBattlePattern* mBattlePattarn;        // _14
     KameckBeam* mBeam;                              // _18
